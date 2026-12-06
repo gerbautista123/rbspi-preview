@@ -56,7 +56,7 @@
   --navy-700: #1422c4;
 
   /* liquid glass */
-  --paper: linear-gradient(150deg, rgba(255, 255, 255, .84), rgba(255, 255, 255, .58));
+  --paper: #ffffff;
   --glass-deep: linear-gradient(150deg, #1c2ae0 0%, #070ea5 48%, #04086e 100%);
   --glass-tint: linear-gradient(150deg, rgba(255, 228, 214, .88), rgba(255, 255, 255, .6));
   --glass-menu: rgba(250, 251, 255, .97);   /* menus sit inside the frosted header, so they can't blur on their own */
@@ -101,7 +101,7 @@
     --navy-900: #02031a;
     --navy-800: #0a14a0;
     --navy-700: #1422c4;
-    --paper: linear-gradient(150deg, rgba(255, 255, 255, .11), rgba(255, 255, 255, .04));
+    --paper: #12163a;
     --glass-deep: linear-gradient(150deg, rgba(40, 56, 240, .7), rgba(7, 14, 165, .55) 50%, rgba(3, 8, 90, .6));
     --glass-tint: linear-gradient(150deg, rgba(255, 106, 43, .18), rgba(255, 255, 255, .04));
     --glass-menu: rgba(14, 18, 52, .97);
@@ -135,7 +135,7 @@
   --navy-900: #02031a;
   --navy-800: #0a14a0;
   --navy-700: #1422c4;
-  --paper: linear-gradient(150deg, rgba(255, 255, 255, .11), rgba(255, 255, 255, .04));
+  --paper: #12163a;
   --glass-deep: linear-gradient(150deg, rgba(40, 56, 240, .7), rgba(7, 14, 165, .55) 50%, rgba(3, 8, 90, .6));
   --glass-tint: linear-gradient(150deg, rgba(255, 106, 43, .18), rgba(255, 255, 255, .04));
   --glass-menu: rgba(14, 18, 52, .97);
@@ -197,7 +197,7 @@ p { margin: 0; }
 }
 
 .section-head { max-width: 640px; margin-bottom: clamp(32px, 5vw, 48px); }
-.section-head h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); margin-bottom: 14px; }
+.section-head h2 { font-size: clamp(2.1rem, 4.4vw, 3.25rem); margin-bottom: 14px; }
 .section-head p { color: var(--ink-soft); font-size: 1.125rem; }
 
 .skip-link {
@@ -343,7 +343,7 @@ p { margin: 0; }
 .nav-sub.one-col { grid-template-columns: minmax(200px, 1fr); }
 .nav-item:hover > .nav-sub,
 .nav-item:focus-within > .nav-sub { opacity: 1; visibility: visible; transform: none; }
-.nav-sub a { border-radius: var(--radius-sm); font-size: .875rem; font-weight: 500; }
+.nav-sub a { border-radius: var(--radius-sm); font-size: .8125rem; font-weight: 500; }
 .nav-sub a:hover { background: var(--blue-50); color: var(--blue-500); }
 
 .header-cta { flex-shrink: 0; }
@@ -518,7 +518,7 @@ p { margin: 0; }
   backdrop-filter: blur(16px) saturate(160%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3);
   color: rgba(255, 255, 255, .92);
-  font-size: .875rem;
+  font-size: .8125rem;
   font-weight: 500;
 }
 .hero-chip b { color: #ffa185; font-weight: 600; }
@@ -526,14 +526,14 @@ p { margin: 0; }
   max-width: 980px;
   margin-bottom: 16px;
   color: #fff;
-  font-size: clamp(2.3rem, 4.4vw, 4rem);
+  font-size: clamp(2.3rem, 5vw, 4rem);
   font-weight: 700;
   font-style: italic;
   letter-spacing: -.035em;
   text-shadow: 0 2px 30px rgba(0, 0, 30, .45);
 }
 .hero h1 em { color: #ffa185; }
-.hero-lede { max-width: 620px; margin-bottom: 28px; color: rgba(255, 255, 255, .9); font-size: clamp(1.02rem, 1.5vw, 1.15rem); text-shadow: 0 1px 14px rgba(0, 0, 30, .6); }
+.hero-lede { max-width: 620px; margin-bottom: 28px; color: rgba(255, 255, 255, .9); font-size: 1.125rem; text-shadow: 0 1px 14px rgba(0, 0, 30, .6); }
 
 /* "I want to…" picker + buttons, like a sign-up field */
 .hero-ask { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; width: 100%; max-width: 720px; }
@@ -585,7 +585,7 @@ p { margin: 0; }
   font-weight: 600;
   text-decoration: none;
 }
-.hero-promo span { padding: 5px 10px; border-radius: 999px; background: var(--brand-orange); font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; }
+.hero-promo span { padding: 5px 10px; border-radius: 999px; background: var(--brand-orange); font-size: .8125rem; letter-spacing: .04em; text-transform: uppercase; }
 .hero-promo::after { content: "→"; transition: transform .2s ease; }
 .hero-promo:hover::after { transform: translateX(3px); }
 .hero-nav { display: flex; align-items: center; gap: 10px; }
@@ -697,12 +697,12 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 .stats-list strong {
   display: block;
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
   font-weight: 800;
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
-.stats-list span { color: rgba(255, 255, 255, .72); font-size: .875rem; }
+.stats-list span { color: rgba(255, 255, 255, .72); font-size: .8125rem; }
 
 @media (max-width: 860px) {
   .stats-list { grid-template-columns: repeat(2, 1fr); }
@@ -724,7 +724,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 }
 .product-panel.is-loans { color: #fff; }
 .product-panel.is-loans h3 { color: #fff; }
-.product-panel h3 { font-size: clamp(1.5rem, 2.8vw, 2rem); margin-bottom: 8px; }
+.product-panel h3 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin-bottom: 8px; }
 .product-panel > p { color: var(--ink-soft); margin-bottom: 24px; }
 .product-panel.is-loans > p { color: rgba(255, 255, 255, .75); }
 
@@ -822,7 +822,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   border: 1px solid var(--line);
 }
 .promo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.promo figcaption { padding: 12px 16px; font-size: .875rem; font-weight: 600; color: var(--heading); }
+.promo figcaption { padding: 12px 16px; font-size: .8125rem; font-weight: 600; color: var(--heading); }
 
 /* ---------- news ---------- */
 
@@ -837,11 +837,11 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 }
 .story img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .story-body { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 26px; flex: 1; }
-.story-tag { color: var(--orange-600); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.story h3 { font-size: 1.375rem; }
+.story-tag { color: var(--orange-600); font-size: .8125rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.story h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); }
 .story p { color: var(--ink-soft); font-size: .9375rem; }
 .story .text-link { margin-top: auto; padding-top: 6px; }
-.story.is-feature h3 { font-size: clamp(1.5rem, 2.8vw, 2rem); }
+.story.is-feature h3 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); }
 .news-side { display: grid; gap: 16px; }
 .news-side .story { flex-direction: row; }
 .news-side .story img { width: 38%; aspect-ratio: auto; min-height: 100%; }
@@ -860,7 +860,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 
 .video-band { background: var(--navy-900); color: #fff; }
 .video-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
-.video-band h2 { color: #fff; font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin-bottom: 14px; }
+.video-band h2 { color: #fff; font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin-bottom: 14px; }
 .video-band p { color: rgba(255, 255, 255, .75); }
 .video-band .eyebrow { color: var(--orange-500); }
 .video-band video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: #000; }
@@ -882,8 +882,8 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   border-radius: var(--radius);
 }
 .branch.is-main { grid-row: span 2; }
-.branch-type { color: var(--orange-600); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.branch h3 { font-size: 1.375rem; }
+.branch-type { color: var(--orange-600); font-size: .8125rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.branch h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); }
 .branch address { font-style: normal; color: var(--ink-soft); font-size: .9375rem; }
 .branch ul { margin: 0; padding: 0; list-style: none; color: var(--ink-soft); font-size: .9375rem; }
 .branch ul a { color: var(--ink); text-decoration: none; font-weight: 600; }
@@ -919,7 +919,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   border-radius: var(--radius-lg);
   color: #fff;
 }
-.cta-band h2 { color: #fff; font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-bottom: 8px; }
+.cta-band h2 { color: #fff; font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin-bottom: 8px; }
 .cta-band p { color: rgba(255, 255, 255, .8); max-width: 520px; }
 .cta-band .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
@@ -933,7 +933,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   padding: clamp(48px, 7vw, 80px) 0 40px;
 }
 /* Toolkit "required line" on deposit pages */
-.required-line { margin: 16px 0 0; font-size: .75rem; line-height: 1.5; opacity: .78; }
+.required-line { margin: 16px 0 0; font-size: .8125rem; line-height: 1.5; opacity: .78; }
 .required-line.is-wide { grid-column: 1 / -1; color: var(--ink-mute); opacity: 1; }
 .footer-brand img { width: 220px; height: auto; margin-bottom: 18px; }
 .site-footer h3 {
@@ -1008,11 +1008,11 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   gap: clamp(28px, 5vw, 64px);
 }
 .page-hero.no-media .page-hero-grid { grid-template-columns: minmax(0, 760px); }
-.page-hero h1 { font-size: clamp(2.3rem, 5.4vw, 4rem); margin-bottom: 18px; letter-spacing: -.035em; }
+.page-hero h1 { font-size: clamp(2.3rem, 5vw, 4rem); margin-bottom: 18px; letter-spacing: -.035em; }
 .page-hero h1 em { font-style: normal; color: var(--orange-500); }
-.page-hero .lede { max-width: 600px; color: var(--ink-soft); font-size: clamp(1.02rem, 1.5vw, 1.15rem); }
+.page-hero .lede { max-width: 600px; color: var(--ink-soft); font-size: 1.125rem; }
 .page-hero .hero-actions { margin: 28px 0 0; }
-.page-hero .fine { margin-top: 18px; color: var(--ink-mute); font-size: .875rem; }
+.page-hero .fine { margin-top: 18px; color: var(--ink-mute); font-size: .8125rem; }
 .page-hero-media img {
   width: 100%;
   aspect-ratio: 16 / 11;
@@ -1029,7 +1029,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   padding: 0;
   list-style: none;
   color: var(--ink-mute);
-  font-size: .875rem;
+  font-size: .8125rem;
 }
 .crumbs li + li::before { content: "/"; margin-right: 6px; color: var(--line); }
 .crumbs a { color: var(--ink-soft); text-decoration: none; }
@@ -1047,7 +1047,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
 }
-.card h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); margin-bottom: 12px; }
+.card h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); margin-bottom: 12px; }
 .card h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); margin-bottom: 14px; }
 .card > p + p { margin-top: 12px; }
 .card > p { color: var(--ink-soft); }
@@ -1103,7 +1103,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 }
 .callout strong { display: block; color: var(--heading); margin-bottom: 2px; }
 
-.note { color: var(--ink-mute); font-size: .875rem; }
+.note { color: var(--ink-mute); font-size: .8125rem; }
 
 /* ---------- detail layout (product pages) ---------- */
 
@@ -1116,7 +1116,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 .detail-layout > *, .stack > * { min-width: 0; }
 .detail-aside { position: sticky; top: 96px; display: grid; gap: 16px; }
 .detail-aside .card { padding: 24px; }
-.detail-aside h2 { font-size: 1.375rem; }
+.detail-aside h2 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); }
 .detail-aside .btn { width: 100%; margin-top: 16px; }
 .detail-aside ul { margin: 12px 0 0; padding: 0; list-style: none; font-size: .9375rem; }
 .detail-aside li { padding: 6px 0; border-top: 1px solid rgba(255, 255, 255, .14); }
@@ -1148,7 +1148,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 .rate-table { width: 100%; min-width: 520px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .rate-table th, .rate-table td { padding: 14px 18px; text-align: right; border-bottom: 1px solid var(--line); }
 .rate-table th:first-child, .rate-table td:first-child { text-align: left; }
-.rate-table thead th { background: var(--blue-50); color: var(--heading); font-size: .875rem; font-weight: 600; }
+.rate-table thead th { background: var(--blue-50); color: var(--heading); font-size: .8125rem; font-weight: 600; }
 .rate-table tbody tr:last-child td { border-bottom: 0; }
 .rate-table tbody tr:nth-child(even) { background: var(--blue-50); }
 .rate-table td:first-child { font-weight: 600; color: var(--heading); }
@@ -1156,7 +1156,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 /* ---------- loan calculator ---------- */
 
 .calc-fields { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; margin-bottom: 16px; }
-.field label { display: block; margin-bottom: 6px; font-size: .875rem; font-weight: 600; color: var(--ink-soft); }
+.field label { display: block; margin-bottom: 6px; font-size: .8125rem; font-weight: 600; color: var(--ink-soft); }
 .field input, .field select {
   width: 100%;
   min-height: 50px;
@@ -1171,7 +1171,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 .calc-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
 .calc-results div { padding: 16px; border-radius: var(--radius-sm); background: var(--blue-50); }
 .calc-results span { display: block; color: var(--ink-mute); font-size: .8125rem; }
-.calc-results strong { font-family: var(--font-display); font-size: 1.5rem; color: var(--heading); font-variant-numeric: tabular-nums; }
+.calc-results strong { font-family: var(--font-display); font-size: clamp(1.25rem, 2.2vw, 1.5rem); color: var(--heading); font-variant-numeric: tabular-nums; }
 .calc-results .is-key { background: var(--glass-deep); }
 .calc-results .is-key span { color: rgba(255, 255, 255, .72); }
 .calc-results .is-key strong { color: #fff; }
@@ -1195,7 +1195,7 @@ html[data-page="home"]:not(.is-scrolled):not(.nav-open) .nav-toggle span::after 
 a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--blue-500); }
 .tile img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--line); }
 .tile-body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 20px 22px 22px; }
-.tile-tag { color: var(--orange-600); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.tile-tag { color: var(--orange-600); font-size: .8125rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .tile h3 { font-size: 1.25rem; }
 .tile p { color: var(--ink-soft); font-size: .9375rem; }
 .tile .text-link { margin-top: auto; padding-top: 6px; font-size: .9375rem; }
@@ -1204,7 +1204,7 @@ a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
 
 .prose-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
 .toc { position: sticky; top: 96px; }
-.toc h2 { font-family: var(--font-body); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 12px; }
+.toc h2 { font-family: var(--font-body); font-size: .8125rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 12px; }
 .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; border-left: 2px solid var(--line); }
 .toc li { counter-increment: toc; }
 .toc a { display: block; padding: 7px 0 7px 16px; margin-left: -2px; border-left: 2px solid transparent; color: var(--ink-soft); font-size: .9375rem; text-decoration: none; }
@@ -1214,7 +1214,7 @@ a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
 .prose { max-width: 720px; }
 .prose > .intro { margin-bottom: 36px; color: var(--ink-soft); font-size: 1.125rem; }
 .prose section { padding: 28px 0; border-top: 1px solid var(--line); scroll-margin-top: 96px; }
-.prose h2 { display: flex; gap: 14px; align-items: baseline; font-size: clamp(1.35rem, 2.4vw, 1.7rem); margin-bottom: 14px; }
+.prose h2 { display: flex; gap: 14px; align-items: baseline; font-size: clamp(1.25rem, 2.2vw, 1.5rem); margin-bottom: 14px; }
 .prose h2 span { color: var(--orange-500); font-size: .8em; font-variant-numeric: tabular-nums; }
 .prose p, .prose li { color: var(--ink-soft); }
 .prose p + p, .prose p + ul, .prose ul + p { margin-top: 12px; }
@@ -1247,7 +1247,7 @@ a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
   background: var(--line);
 }
 .timeline li:last-child::before { display: none; }
-.timeline strong { font-family: var(--font-display); font-size: 1.375rem; color: var(--orange-600); line-height: 1.2; }
+.timeline strong { font-family: var(--font-display); font-size: clamp(1.25rem, 2.2vw, 1.5rem); color: var(--orange-600); line-height: 1.2; }
 .timeline div { position: relative; padding-left: 22px; }
 .timeline div::before {
   content: "";
@@ -1283,7 +1283,7 @@ a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
 .year-tabs button:hover { border-color: var(--blue-500); }
 .year-tabs button[aria-pressed="true"] { background: var(--blue-500); border-color: var(--blue-500); color: var(--on-blue); }
 .report-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
-.report-bar h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); }
+.report-bar h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); }
 .report-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
 @media (max-width: 520px) { .report-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
 .report-page {
@@ -1298,7 +1298,7 @@ a.tile:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
   font: inherit;
 }
 .report-page img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
-.report-page span { display: block; padding: 8px 10px; color: var(--ink-soft); font-size: .75rem; line-height: 1.35; }
+.report-page span { display: block; padding: 8px 10px; color: var(--ink-soft); font-size: .8125rem; line-height: 1.35; }
 .report-page:hover { border-color: var(--blue-500); }
 
 .lightbox {
@@ -1437,7 +1437,7 @@ a.tile:hover, .story:hover, .promo:hover, .report-page:hover { transform: transl
 .faq details { padding: 4px 22px; }
 .faq summary { padding: 16px 0; font-weight: 600; color: var(--heading); cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--orange-500); font-size: 1.375rem; line-height: 1; transition: transform .2s ease; }
+.faq summary::after { content: "+"; color: var(--orange-500); font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1; transition: transform .2s ease; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding: 0 0 18px; color: var(--ink-soft); }
 
@@ -1475,7 +1475,7 @@ a.tile:hover, .story:hover, .promo:hover, .report-page:hover { transform: transl
   display: block;
   margin-bottom: 4px;
   color: var(--orange-600);
-  font-size: .75rem;
+  font-size: .8125rem;
   font-weight: 700;
   letter-spacing: .12em;
 }
@@ -1532,9 +1532,9 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
   letter-spacing: -.025em;
   line-height: 1.04;
 }
-.hero h1 { font-size: clamp(2.1rem, 3.9vw, 3.5rem); letter-spacing: -.03em; }
+.hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.25rem); letter-spacing: -.03em; }
 .hero h1 em { font-style: normal; }
-.page-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.5rem); }
+.page-hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.25rem); }
 .section-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); }
 
 /* ---- Icons ---- */
@@ -1595,7 +1595,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
   text-decoration: none;
   overflow: hidden;
 }
-.bento-tile h3 { font-size: 1.375rem; margin-bottom: 8px; }
+.bento-tile h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); margin-bottom: 8px; }
 .bento-tile > p { color: var(--ink-soft); }
 
 .bento-save { grid-column: 1 / 8; grid-row: 1 / 3; color: #fff; border-color: rgba(255, 255, 255, .14);
@@ -1617,7 +1617,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
 .bento-chips a {
   display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px;
   border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px;
-  color: #fff; font-size: .875rem; font-weight: 600; text-decoration: none;
+  color: #fff; font-size: .8125rem; font-weight: 600; text-decoration: none;
   transition: background-color var(--t-quick) var(--ease);
 }
 .bento-chips a:hover { background: rgba(255, 255, 255, .14); }
@@ -1691,7 +1691,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
   position: absolute; left: 0; top: 40px; display: grid; place-items: center; width: 40px; height: 40px;
   border-radius: 50%; border: 1.5px solid currentColor; color: var(--blue-500); font-weight: 700;
 }
-.journey-step h3 { font-size: 1.375rem; margin-bottom: 8px; }
+.journey-step h3 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); margin-bottom: 8px; }
 .journey-step p { max-width: 52ch; color: var(--ink-soft); margin-bottom: 12px; }
 @media (max-width: 860px) {
   .journey-grid { grid-template-columns: 1fr; }
@@ -1737,7 +1737,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
 .range-field input[type="range"]:focus-visible { outline: 3px solid #fff; outline-offset: 4px; border-radius: 6px; }
 .planner-result { margin: 6px 0 24px; padding: 20px 22px; border-radius: 16px; background: rgba(0, 0, 40, .3); }
 .planner-result span { display: block; color: rgba(255, 255, 255, .78); font-size: .9375rem; }
-.planner-result strong { display: block; margin: 2px 0 6px; font-family: var(--font-headline); font-weight: 900; font-size: clamp(2.2rem, 4.4vw, 3.2rem); letter-spacing: -.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.planner-result strong { display: block; margin: 2px 0 6px; font-family: var(--font-headline); font-weight: 900; font-size: clamp(2.1rem, 4.4vw, 3.25rem); letter-spacing: -.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .planner-result small { display: block; color: rgba(255, 255, 255, .7); font-size: .8125rem; line-height: 1.5; }
 .planner .btn-primary { background: linear-gradient(180deg, #ff5226, var(--brand-orange)); }
 .planner .btn-primary:hover { background: linear-gradient(180deg, #ff6438, #f02a00); }
@@ -1778,7 +1778,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
   }
   .action-bar a {
     display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; border-radius: 999px;
-    color: var(--heading); font-size: .875rem; font-weight: 600; text-decoration: none;
+    color: var(--heading); font-size: .8125rem; font-weight: 600; text-decoration: none;
   }
   .action-bar a.is-primary { background: linear-gradient(180deg, #2a37e8, var(--brand-blue)); color: #fff; }
   .action-bar .ico { width: 20px; height: 20px; }
@@ -1827,12 +1827,12 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
 .journey-caption p { display: none; margin: 0 0 12px; }
 .journey-caption p.is-on { display: block; animation: cap-in var(--t-standard) var(--ease); }
 .journey-caption span { display: block; color: var(--orange-600); font-size: .8125rem; font-weight: 600; }
-.journey-caption b { display: block; color: var(--heading); font-size: 1.0625rem; line-height: 1.3; }
+.journey-caption b { display: block; color: var(--heading); font-size: 1rem; line-height: 1.3; }
 @keyframes cap-in { from { opacity: 0; transform: translateY(4px); } }
 .journey-caption .journey-track { position: static; }
 .journey-track li { background: var(--blue-50); }
 .journey-track li.is-on { background: var(--blue-500); }
-.journey .section-head h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); }
+.journey .section-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); }
 .journey-step { padding: 28px 0 28px 64px; opacity: .55; }
 .journey-num { top: 28px; transition: background-color var(--t-standard) var(--ease), color var(--t-standard) var(--ease); }
 .journey-step.is-on .journey-num { background: var(--blue-500); border-color: var(--blue-500); color: #fff; }
@@ -1861,6 +1861,20 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     "sameAs": ["https://www.facebook.com/rbsanpascual"]
   }
   </script>
+
+  <style>
+  /* ===== Slop Patterns review (Dec 2026): glass only on header + phone action bar, no link arrows ===== */
+  .card, .product-panel, .branch, .tile, .story, .promo, .steps li, .table-wrap, .report-page, .year-tabs button,
+  .cta-band, .btn-ghost, .planner-card, .journey-caption, .hero-chip, .hero-ask select, .btn-glass, .hero-promo,
+  .hero-nav > button, .hero-bar { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .hero-bar { background: rgba(4, 8, 50, .82); }
+  .text-link::after, .hero-promo::after, .product-list a::after, .related a::after { content: none; }
+  .text-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .text-link:hover, .text-link:focus-visible { text-decoration-thickness: 2px; }
+  /* Canva brand photos: subject sits right of centre */
+  .page-hero-media img[src*="/brand/"], .tile img[src*="/brand/"] { object-position: 70% 50%; }
+  .journey-note { margin-top: 8px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  </style>
 </head>
 <body>
   <div style="position:fixed;z-index:9999;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:#14163a;color:#fff;font:600 12px/1.3 system-ui,sans-serif;opacity:.85;pointer-events:none" class="preview-ribbon">Preview for approval · not the live RBSPI website</div>
@@ -1997,7 +2011,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
          To add one, copy an <li> here AND add a matching data-label / data-link line below.
          Time per banner: data-interval (milliseconds). -->
     <section class="hero" id="banners" data-interval="6000" aria-roledescription="carousel" aria-label="Featured banners">
-      <div class="hero-glow" aria-hidden="true"></div>
 
       <!-- Background: the RBSPI emblem as a faint outline. Change its strength with --watermark in the CSS. -->
       <svg class="hero-watermark" viewBox="-2 -2 104 104" aria-hidden="true">
@@ -2041,7 +2054,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <option value="loan-ofw" data-fil="OFW ako o pamilya ng OFW">I’m an OFW or OFW family</option>
             <option value="loans" data-fil="Ipakita ang lahat ng pautang">Show me all loans</option>
           </select>
-          <button class="btn btn-primary" type="submit" data-fil="Magsimula">Get started</button>
+          <button class="btn btn-primary" type="submit" data-fil="Ipakita ang mga opsyon ko">Show my options</button>
           <a class="btn btn-glass" href="#contact" data-fil="Hanapin ang sangay">Find a branch</a>
         </form>
         </div>
@@ -2200,6 +2213,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <p data-fil="Para sa pagbili, pagpapatayo o pagpapaayos ng bahay ang Housing Loan, at sinusuri ng branch team ang bawat aplikasyon.">A Housing Loan helps you buy, build or renovate. Every application is reviewed by your branch team, who will update you at each step.</p>
             <a class="text-link" href="#loan-housing">Housing Loan</a>
           </article>
+          <p class="journey-note" data-fil="Nakalista sa bawat product page ang mga kailangang dalhin, at gagabayan ka ng aming branch team nang personal.">Each product page lists exactly what to bring, and our branch team walks you through every step in person. <a class="text-link" href="#branches" data-fil="Hanapin ang pinakamalapit na sangay">Find your nearest branch</a></p>
         </div>
       </div>
     </section>
@@ -2256,37 +2270,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     </section>
 
     <!-- How it works -->
-    <section class="section why">
-      <div class="container why-grid">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow" data-fil="Paano magsimula">How to get started</span>
-          <h2 data-fil="Tatlong hakbang, isang kaibigang mukha.">Three steps, one friendly face.</h2>
-          <p>Whether you’re opening your first account or applying for a loan, our branch team walks you through every step in person.</p>
-          <p style="margin-top:20px"><a class="text-link" href="#branches">Find your nearest branch</a></p>
-        </div>
-        <ol class="steps">
-          <li data-reveal>
-            <div>
-              <h3>Visit or call a branch</h3>
-              <p>Tell us what you’re saving or borrowing for. We’ll recommend the account or loan that fits.</p>
-            </div>
-          </li>
-          <li data-reveal>
-            <div>
-              <h3>Bring your requirements</h3>
-              <p>Valid IDs and a few documents. Each product page lists exactly what you need, so there are no surprises.</p>
-            </div>
-          </li>
-          <li data-reveal>
-            <div>
-              <h3>Start saving or receive your loan</h3>
-              <p>Your account is opened at the branch. Loans are released once approved, following the bank’s evaluation of eligibility and creditworthiness.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
     <!-- Promos (replaces the auto-opening popup) -->
     <section class="section" id="promos">
       <div class="container">
@@ -2318,7 +2301,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <img src="images/web/article-1.jpg" alt="A woman thinking about her financial future" loading="lazy">
             <div class="story-body">
               <span class="story-tag">Saving</span>
-              <h3>Small steps today can help build a brighter future</h3>
+              <h3>Start with ₱100, then add a little every payday</h3>
               <p>Starting with a manageable amount and saving regularly turns long-term goals into a practical plan. Choose an approach that fits your needs and revisit it as your priorities change.</p>
               <a class="text-link" href="#deposits">Explore deposit accounts</a>
             </div>
@@ -2328,21 +2311,24 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
               <img src="images/web/article-2.jpg" alt="A customer preparing for new opportunities" loading="lazy">
               <div class="story-body">
                 <span class="story-tag">Planning</span>
-                <h3>From today’s needs to tomorrow’s dreams</h3>
+                <h3>Estimate your monthly payment before you visit</h3>
+              <a class="text-link" href="#planner">Try the planner</a>
               </div>
             </article>
             <article class="story" data-reveal>
               <img src="images/web/article-3.jpg" alt="A bank employee helping a customer" loading="lazy">
               <div class="story-body">
                 <span class="story-tag">Service</span>
-                <h3>Guidance for your next financial step</h3>
+                <h3>What to bring on your first branch visit</h3>
+              <a class="text-link" href="#deposit-bs-requirements">See the list</a>
               </div>
             </article>
             <article class="story" data-reveal>
               <img src="images/web/article-4.jpg" alt="A couple planning their future together" loading="lazy">
               <div class="story-body">
                 <span class="story-tag">Goals</span>
-                <h3>Make room for the goals you’re growing toward</h3>
+                <h3>Earn higher rates by saving for 90 to 360 days</h3>
+              <a class="text-link" href="#deposit-ssd">See the rates</a>
               </div>
             </article>
           </div>
@@ -2477,7 +2463,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container">
         <div class="grid-3">
           <a class="tile is-poster" href="#deposit-bs" data-reveal>
-            <img src="images/web/deposit-bs.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/deposit-bs.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Everyday</span>
               <h3>Basic Savings</h3>
@@ -2486,7 +2472,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile is-poster" href="#deposit-reg" data-reveal>
-            <img src="images/web/deposit-rs.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/deposit-reg.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Passbook</span>
               <h3>Regular Savings</h3>
@@ -2495,7 +2481,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile is-poster" href="#deposit-bb" data-reveal>
-            <img src="images/web/deposit-bb.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/deposit-bb.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">For kids</span>
               <h3>Bata Batuta Savings</h3>
@@ -2504,7 +2490,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile is-poster" href="#deposit-ssd" data-reveal>
-            <img src="images/web/deposit-ssd.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/deposit-ssd.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Higher returns</span>
               <h3>Special Savings</h3>
@@ -2513,7 +2499,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile is-poster" href="#deposit-ca" data-reveal>
-            <img src="images/web/deposit-ca.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/deposit-ca.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Payments</span>
               <h3>Checking Account</h3>
@@ -2552,7 +2538,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#deposits">Deposits</a></li><li aria-current="page">Basic Savings</li></ol>
-          <span class="eyebrow">Save today. Grow tomorrow.</span>
           <h1>Basic Savings</h1>
           <p class="lede">An everyday passbook account you can open with just ₱100.</p>
           <div class="hero-actions">
@@ -2560,8 +2545,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <a class="btn btn-ghost" href="#deposit-bs-requirements">What to bring</a>
           </div>
         </div>
-        <div class="page-hero-media is-poster">
-          <img src="images/web/deposit-bsbanner1.jpg" alt="Basic Savings at RBSPI" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/deposit-bs.jpg" alt="Basic Savings at RBSPI" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -2569,19 +2554,12 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Account overview</span>
-            <h2>About this account</h2>
-            <p>A practical everyday savings account designed for depositors who want a safe place to build funds while maintaining easy access to their money.</p>
-          </section>
           <div class="grid-2">
             <section class="card" id="deposit-bs-requirements" data-reveal>
-              <span class="eyebrow">What to bring</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Initial deposit of ₱100.00</li><li>Two (2) photocopies of valid government-issued IDs</li><li>Any proof of billing address</li></ul>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Benefits</span>
               <h3>Features</h3>
               <ul class="checklist"><li>Passbook account</li><li>Interest rate of 0.125%</li><li>Interest credited quarterly</li><li>No minimum average daily balance</li><li>PDIC insured up to ₱1,000,000.00</li></ul>
             </section>
@@ -2622,7 +2600,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#deposits">Deposits</a></li><li aria-current="page">Bata Batuta Savings</li></ol>
-          <span class="eyebrow">Save today. Grow tomorrow.</span>
           <h1>Bata Batuta Savings</h1>
           <p class="lede">A first savings account to help children build good money habits.</p>
           <div class="hero-actions">
@@ -2630,8 +2607,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <a class="btn btn-ghost" href="#deposit-bb-requirements">What to bring</a>
           </div>
         </div>
-        <div class="page-hero-media is-poster">
-          <img src="images/web/deposit-bbbanner1.jpg" alt="Bata Batuta Savings at RBSPI" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/deposit-bb.jpg" alt="Bata Batuta Savings at RBSPI" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -2639,19 +2616,12 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Account overview</span>
-            <h2>About this account</h2>
-            <p>A practical everyday savings account designed for depositors who want a safe place to build funds while maintaining easy access to their money.</p>
-          </section>
           <div class="grid-2">
             <section class="card" id="deposit-bb-requirements" data-reveal>
-              <span class="eyebrow">What to bring</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Initial deposit of ₱100.00</li><li>Two (2) photocopies of valid government-issued IDs</li><li>Any proof of billing address</li></ul>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Benefits</span>
               <h3>Features</h3>
               <ul class="checklist"><li>Passbook account</li><li>Interest rate of 0.125%</li><li>Interest credited quarterly</li><li>No minimum average daily balance</li><li>PDIC insured up to ₱1,000,000.00</li></ul>
             </section>
@@ -2692,7 +2662,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#deposits">Deposits</a></li><li aria-current="page">Regular Savings</li></ol>
-          <span class="eyebrow">Save today. Grow tomorrow.</span>
           <h1>Regular Savings</h1>
           <p class="lede">Passbook savings that earns interest, credited quarterly.</p>
           <div class="hero-actions">
@@ -2700,8 +2669,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <a class="btn btn-ghost" href="#deposit-reg-requirements">What to bring</a>
           </div>
         </div>
-        <div class="page-hero-media is-poster">
-          <img src="images/web/deposit-sdbanner1.jpg" alt="Regular Savings at RBSPI" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/deposit-reg.jpg" alt="Regular Savings at RBSPI" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -2709,19 +2678,12 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Account overview</span>
-            <h2>About this account</h2>
-            <p>A practical everyday savings account designed for depositors who want a safe place to build funds while maintaining easy access to their money.</p>
-          </section>
           <div class="grid-2">
             <section class="card" id="deposit-reg-requirements" data-reveal>
-              <span class="eyebrow">What to bring</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Initial deposit of ₱100.00</li><li>Two (2) photocopies of valid government-issued IDs</li><li>Any proof of billing address</li></ul>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Benefits</span>
               <h3>Features</h3>
               <ul class="checklist"><li>Passbook account</li><li>Interest rate of 0.125%</li><li>Interest credited quarterly</li><li>No minimum average daily balance</li><li>PDIC insured up to ₱1,000,000.00</li></ul>
             </section>
@@ -2762,7 +2724,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#deposits">Deposits</a></li><li aria-current="page">Checking Account</li></ol>
-          <span class="eyebrow">Save today. Grow tomorrow.</span>
           <h1>Checking Account</h1>
           <p class="lede">A checking account for paying bills, suppliers and everyday expenses.</p>
           <div class="hero-actions">
@@ -2770,8 +2731,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <a class="btn btn-ghost" href="#deposit-ca-requirements">What to bring</a>
           </div>
         </div>
-        <div class="page-hero-media is-poster">
-          <img src="images/web/deposit-ca-banner.jpg" alt="Checking Account at RBSPI" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/deposit-ca.jpg" alt="Checking Account at RBSPI" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -2779,19 +2740,12 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Account overview</span>
-            <h2>About this account</h2>
-            <p>A practical everyday savings account designed for depositors who want a safe place to build funds while maintaining easy access to their money.</p>
-          </section>
           <div class="grid-2">
             <section class="card" id="deposit-ca-requirements" data-reveal>
-              <span class="eyebrow">What to bring</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Initial deposit of ₱100.00</li><li>Two (2) photocopies of valid government-issued IDs</li><li>Any proof of billing address</li></ul>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Benefits</span>
               <h3>Features</h3>
               <ul class="checklist"><li>Passbook account</li><li>Interest rate of 0.125%</li><li>Interest credited quarterly</li><li>No minimum average daily balance</li><li>PDIC insured up to ₱1,000,000.00</li></ul>
             </section>
@@ -2832,7 +2786,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#deposits">Deposits</a></li><li aria-current="page">Special Savings</li></ol>
-          <span class="eyebrow">Save today. Grow tomorrow.</span>
           <h1>Special Savings</h1>
           <p class="lede">Earn higher rates when you keep your money for 90, 180 or 360 days.</p>
           <div class="hero-actions">
@@ -2840,8 +2793,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             <a class="btn btn-ghost" href="#deposit-ssd-requirements">What to bring</a>
           </div>
         </div>
-        <div class="page-hero-media is-poster">
-          <img src="images/web/deposit-ssdbanner1.jpg" alt="Special Savings at RBSPI" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/deposit-ssd.jpg" alt="Special Savings at RBSPI" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -2849,25 +2802,17 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Account overview</span>
-            <h2>About this account</h2>
-            <p>A practical everyday savings account designed for depositors who want a safe place to build funds while maintaining easy access to their money.</p>
-          </section>
           <div class="grid-2">
             <section class="card" id="deposit-ssd-requirements" data-reveal>
-              <span class="eyebrow">What to bring</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Initial deposit of ₱100.00</li><li>Two (2) photocopies of valid government-issued IDs</li><li>Any proof of billing address</li></ul>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Benefits</span>
               <h3>Features</h3>
               <ul class="checklist"><li>Passbook account</li><li>Interest rate of 0.125%</li><li>Interest credited quarterly</li><li>No minimum average daily balance</li><li>PDIC insured up to ₱1,000,000.00</li></ul>
             </section>
           </div>
           <section class="card" data-reveal>
-            <span class="eyebrow">Interest rates</span>
             <h3>Rates by deposit amount and term</h3>
             <div class="table-wrap" style="margin-top:8px">
               <table class="rate-table">
@@ -2924,7 +2869,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container">
         <div class="grid-3">
           <a class="tile" href="#loan-housing" data-reveal>
-            <img src="images/web/loan-housing.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-housing.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Home</span>
               <h3>Housing Loan</h3>
@@ -2933,7 +2878,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-msme" data-reveal>
-            <img src="images/web/loan-msme.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-msme.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Business</span>
               <h3>Micro, Small &amp; Medium Enterprises (MSME) Loan</h3>
@@ -2942,7 +2887,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-agri" data-reveal>
-            <img src="images/web/loan-agricultural.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-agricultural.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Agriculture</span>
               <h3>Agricultural Loan</h3>
@@ -2951,7 +2896,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-salary" data-reveal>
-            <img src="images/web/loan-salary.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-salary.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Personal</span>
               <h3>Salary Deduction (ILP) Loan</h3>
@@ -2960,7 +2905,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-apds" data-reveal>
-            <img src="images/web/loan-apds.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-apds.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Payroll</span>
               <h3>Teacher's Salary Loan</h3>
@@ -2969,7 +2914,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-pension" data-reveal>
-            <img src="images/web/loan-pension.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-pension.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Retirement</span>
               <h3>Pension Loan</h3>
@@ -2978,7 +2923,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-ofw" data-reveal>
-            <img src="images/web/loan-ofw.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-ofw.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Overseas</span>
               <h3>Overseas Filipino Workers (OFWs) Loan</h3>
@@ -2987,7 +2932,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-car" data-reveal>
-            <img src="images/web/loan-car.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-car.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Auto</span>
               <h3>Car Loan</h3>
@@ -2996,7 +2941,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-appliances" data-reveal>
-            <img src="images/web/loan-appliances.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-appliances.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Household</span>
               <h3>Appliances Loan</h3>
@@ -3005,7 +2950,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-travel" data-reveal>
-            <img src="images/web/loan-travel.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-travel.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Travel</span>
               <h3>Travel Loan</h3>
@@ -3014,7 +2959,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
             </div>
           </a>
           <a class="tile" href="#loan-government" data-reveal>
-            <img src="images/web/loan-government.jpg" alt="" loading="lazy">
+            <img src="images/web/brand/loan-government.jpg" alt="" loading="lazy">
             <div class="tile-body">
               <span class="tile-tag">Institution</span>
               <h3>Government Institutions Loan</h3>
@@ -3052,17 +2997,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Housing Loan</li></ol>
-          <span class="eyebrow">Home financing</span>
           <h1>Housing Loan</h1>
-          <p class="lede">A Housing Loan is a financial product designed to support individuals in purchasing or constructing their dream home.</p>
+          <p class="lede">Buy a new house, build on land you own, renovate, or refinance a home loan, with up to 10 years to pay.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-housing-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-housing.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-housing.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3070,25 +3014,17 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Housing Loan</h2>
-              <p>Financing options to help purchase a new home, construct on owned land, renovate an existing home, or refinance a home loan.</p>
-          </section>
 
             <section class="card" data-reveal>
-              <span class="eyebrow">Loan purposes</span>
               <h3>What you can use it for</h3>
               <ul class="checklist is-cols"><li>Purchasing a new house</li><li>Constructing on owned land</li><li>Renovating or repairing</li><li>Improving an existing house</li><li>Refinancing a home loan</li></ul>
             </section>
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
-              <ul class="checklist"><li>Low add-on rates</li><li>Competitive terms</li><li>Clear steps from application to release</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
+              <ul class="checklist"><li>Low add-on rates</li><li>Clear steps from application to release</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-housing-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>Latest 2 valid IDs</li><li>Collateral documents</li><li>Billing documents (any)</li><li>Income documents</li><li>Statement of accounts</li></ul>
               
@@ -3135,17 +3071,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Micro, Small &amp; Medium Enterprises (MSME) Loan</li></ol>
-          <span class="eyebrow">Business financing</span>
           <h1>Micro, Small &amp; Medium Enterprises (MSME) Loan</h1>
-          <p class="lede">An MSME Loan supports entrepreneurs and business owners in their operations and growth.</p>
+          <p class="lede">Financing for your business, whether for working capital, new equipment or expansion, with up to 10 years to pay.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-msme-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-msme.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-msme.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3153,25 +3088,17 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Micro, Small &amp; Medium Enterprises (MSME) Loan</h2>
-              <p>Flexible financing for business expansion, equipment purchases, and working capital so you can focus on productivity and growth.</p>
-          </section>
 
             <section class="card" data-reveal>
-              <span class="eyebrow">Loan purposes</span>
               <h3>What you can use it for</h3>
               <ul class="checklist is-cols"><li>Working capital needs</li><li>Purchasing business equipment and machinery</li><li>Expanding business operations</li><li>Buying inventory and raw materials</li><li>Renovating business premises</li><li>Investing in technology and digital transformation</li></ul>
             </section>
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
-              <ul class="checklist"><li>Low add-on rates</li><li>Competitive terms</li><li>Clear steps, with updates from your branch team</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
+              <ul class="checklist"><li>Low add-on rates</li><li>Clear steps, with updates from your branch team</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-msme-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>Latest 2 valid IDs</li><li>Collateral documents</li><li>Billing documents (any)</li><li>Business documents</li></ul>
               
@@ -3218,17 +3145,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Agricultural Loan</li></ol>
-          <span class="eyebrow">Agricultural financing</span>
           <h1>Agricultural Loan</h1>
-          <p class="lede">An Agricultural Loan is designed to support farmers and agricultural businesses in their operations and investments.</p>
+          <p class="lede">Financing for farmers and agricultural businesses, for day-to-day operations and farm investments, with up to 10 years to pay.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-agri-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-agricultural.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-agricultural.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3236,20 +3162,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Agricultural Loan</h2>
-              <p>Financing support for agricultural projects, with terms subject to creditworthiness and bank evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
-              <ul class="checklist"><li>Low add-on rates</li><li>Competitive terms</li><li>Help from our branch team at every step</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
+              <ul class="checklist"><li>Low add-on rates</li><li>Help from our branch team at every step</li><li>Up to 10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-agri-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Original title</li><li>Tax declaration</li><li>Tax clearance</li><li>Vicinity map</li><li>Land Registration Authority (LRA) documents</li><li>Subdivision plan</li><li>2pcs of 1x1 ID picture</li><li>Latest 2 valid IDs</li><li>Marriage contract</li><li>Barangay, police, or NBI clearance (any)</li><li>Billing statement (any)</li><li>ITR or payslip (any)</li><li>Statement of account</li><li>Business permits / DTI / SEC documents, if applicable</li></ul>
               
@@ -3296,17 +3215,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Salary Deduction (ILP) Loan</li></ol>
-          <span class="eyebrow">Salary deduction financing</span>
           <h1>Salary Deduction (ILP) Loan</h1>
-          <p class="lede">A Salary Deduction (ILP) Loan provides funding for employees, with deductions made directly from salary.</p>
+          <p class="lede">For employees with a steady income. You borrow based on your salary and pay through salary deduction over 1 to 2 years.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-salary-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-salary.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-salary.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3314,20 +3232,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Salary Deduction (ILP) Loan</h2>
-              <p>Flexible financing for employees with stable income, subject to eligibility and bank evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loanable amount based on salary</li><li>Clear steps, with updates from your branch team</li><li>1–2 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-salary-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li class="group">For the employer</li><li>Notarized Memorandum of Agreement</li><li>Company Cedula (CTC)</li><li>Business documents</li><li>Board Resolution or Secretary's Certificate</li><li>2pcs of 1x1 picture of the authorized signatory</li><li class="group">For the employee</li><li>2pcs of 1x1 picture</li><li>Latest 2 valid IDs</li><li>Payslips for 3 consecutive months</li><li>Certificate of employment</li><li>Authority to Deduct (ATD)</li></ul>
               
@@ -3374,7 +3285,6 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Teacher's Salary Loan</li></ol>
-          <span class="eyebrow">Teacher salary financing</span>
           <h1>Teacher's Salary Loan</h1>
           <p class="lede">Flexible salary loans for public school teachers, with monthly payments through payroll deduction.</p>
           <div class="hero-actions">
@@ -3383,8 +3293,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-apds.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-apds.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3392,14 +3302,8 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Teacher's Salary Loan</h2>
-              <p>Eligible teachers may apply for up to ₱500,000, subject to credit evaluation and approval.</p>
-          </section>
 
             <section class="card" id="calculator" data-reveal>
-              <span class="eyebrow">Estimate</span>
               <h2>Loan calculator</h2>
               <p>See an estimate of your monthly amortization before you visit.</p>
               <div class="calc-fields" style="margin-top:20px">
@@ -3427,18 +3331,15 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
               <p class="note" style="margin-top:14px">Estimate only, using a fixed 7% annual interest rate. Actual terms, charges and net proceeds are subject to approval.</p>
             </section>
             <section class="card" data-reveal>
-              <span class="eyebrow">Loan purposes</span>
               <h3>What you can use it for</h3>
               <ul class="checklist is-cols"><li>Emergency expenses</li><li>Medical expenses</li><li>Educational expenses</li><li>Home improvements</li><li>Other personal financial needs</li></ul>
             </section>
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Clear, step-by-step service</li><li>12–60 month terms</li><li>High net proceeds</li><li>Up to ₱500,000 loan amount</li><li>No collateral required</li><li>7% interest rate</li></ul>
             </section>
             <section class="card" id="loan-apds-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>Latest 2 valid IDs</li><li>One month latest payslip</li><li>Appointment letter</li><li>Billing statement</li></ul>
               
@@ -3485,17 +3386,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Pension Loan</li></ol>
-          <span class="eyebrow">Pensioner financing</span>
           <h1>Pension Loan</h1>
-          <p class="lede">A Pension Loan provides funding for retirees, with deductions made directly from pension payments.</p>
+          <p class="lede">For retirees with a steady pension. Borrow up to 75% of your pension and pay through pension deduction over 1 to 10 years.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-pension-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-pension.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-pension.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3503,20 +3403,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Pension Loan</h2>
-              <p>Flexible financing for retirees with a stable pension, subject to eligibility and bank evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loanable amount up to 75% of pension</li><li>Clear steps, with updates from your branch team</li><li>1–10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-pension-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>SSS ID and other valid IDs</li><li>SSS certificate / Retirement Claim Form (optional)</li><li>Barangay clearance</li><li>3 months of bank statements</li><li>ATM card or passbook</li><li>Billing statement</li><li>Birth certificate</li></ul>
               
@@ -3563,17 +3456,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Overseas Filipino Workers (OFWs) Loan</li></ol>
-          <span class="eyebrow">OFW financing</span>
           <h1>Overseas Filipino Workers (OFWs) Loan</h1>
-          <p class="lede">An OFW Loan provides funding for overseas Filipino workers, with deductions made directly from remittances.</p>
+          <p class="lede">For overseas Filipino workers. Borrow up to ₱100,000 and pay through deductions from your remittances over 1 to 10 years.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-ofw-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-ofw.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-ofw.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3581,20 +3473,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Overseas Filipino Workers (OFWs) Loan</h2>
-              <p>Financial assistance for qualified applicants, subject to eligibility and credit evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loanable amount up to ₱100,000</li><li>Clear steps, with updates from your branch team</li><li>1–10 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-ofw-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>2 valid IDs</li><li>Birth certificate</li><li>Barangay clearance</li><li>3 months of bank statements</li><li>Marriage contract</li><li>Billing statement</li><li>Contract of employment</li><li>ATM card where remittance is credited</li><li>Post-dated checks (PDC)</li><li>Real Estate Mortgage (REM)</li><li>Chattel Mortgage, if applicable</li><li>Deed of Assignment (DOA)</li></ul>
               
@@ -3641,17 +3526,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Car Loan</li></ol>
-          <span class="eyebrow">Vehicle financing</span>
           <h1>Car Loan</h1>
-          <p class="lede">Move toward your next vehicle with financing based on the car unit price and flexible repayment terms, subject to credit evaluation and approval.</p>
+          <p class="lede">Financing for a brand-new vehicle for personal, family or business use. The amount depends on the car’s price, and the car serves as collateral.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-car-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to creditworthiness and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-car.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-car.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3659,20 +3543,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Financing for your next vehicle</h2>
-              <p>RBSPI car financing can help you purchase a brand-new vehicle for personal, family, or business transportation. Loan amount depends on the vehicle price, and applications are assessed based on creditworthiness.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loan amount based on the car unit price</li><li>Loan secured by a chattel mortgage</li><li>The mortgaged vehicle must be insured</li><li>Processing and approval are subject to credit evaluation</li></ul>
             </section>
             <section class="card" id="loan-car-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>Two 1x1 photographs</li><li>Two valid IDs</li><li>Barangay clearance</li><li>Three months of bank statements</li><li>Marriage contract and birth certificate, if applicable</li><li>Contract of employment</li><li>Latest three months of payslips</li></ul>
               <div class="callout"><strong>Vehicle collateral</strong>Certificate of Registration (CR), Official Receipt (OR), and post-dated checks (PDCs).</div>
@@ -3719,17 +3596,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Appliances Loan</li></ol>
-          <span class="eyebrow">Appliance financing</span>
           <h1>Appliances Loan</h1>
-          <p class="lede">An Appliances Loan provides convenient funding for household appliances with flexible repayment terms.</p>
+          <p class="lede">Borrow up to ₱100,000 for home appliances, computers, furniture, machinery or equipment.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-appliances-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-appliances.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-appliances.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3737,20 +3613,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Appliances Loan</h2>
-              <p>Financial assistance for qualified applicants purchasing home appliances, computers, furniture, machinery, and equipment at favorable prices and interest rates.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loanable amount up to ₱100,000</li><li>Clear steps, with updates from your branch team</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-appliances-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>2 valid IDs</li><li>Barangay clearance</li><li>3 months of bank statements</li><li>Marriage contract</li><li>Birth certificate</li><li>Contract of employment</li><li>Latest 3 months of payslips</li></ul>
               
@@ -3797,17 +3666,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Travel Loan</li></ol>
-          <span class="eyebrow">Travel financing</span>
           <h1>Travel Loan</h1>
-          <p class="lede">A Travel Loan provides convenient funding for travel expenses with flexible repayment terms.</p>
+          <p class="lede">Financing to pay for a planned trip.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-travel-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-travel.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-travel.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3815,20 +3683,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Travel Loan</h2>
-              <p>A financing option designed to help customers fund planned travel, subject to eligibility and bank evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loan amount depends on the car unit price</li><li>Loan supported by a chattel mortgage</li><li>The mortgaged vehicle must be insured</li><li>Clear steps, with updates from your branch team</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-travel-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li>2pcs of 1x1 picture</li><li>2 valid IDs</li><li>Barangay clearance</li><li>Marriage contract</li><li>Birth certificate</li><li>Proof of income</li><li>Co-maker</li><li>ATM debit card</li><li>Post-dated check (PDC)</li></ul>
               
@@ -3877,17 +3738,16 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="container page-hero-grid">
         <div>
           <ol class="crumbs" aria-label="Breadcrumb"><li><a href="#home">Home</a></li><li><a href="#loans">Loans</a></li><li aria-current="page">Government Institutions Loan</li></ol>
-          <span class="eyebrow">Government employee financing</span>
           <h1>Government Institutions Loan</h1>
-          <p class="lede">A Government Institutions Loan provides funding for government employees and institutions, with deductions made directly from salary.</p>
+          <p class="lede">For government employees with a steady income. You borrow based on your salary and pay through salary deduction over 1 to 2 years.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#contact">Talk to our team</a>
             <a class="btn btn-ghost" href="#loan-government-requirements">See requirements</a>
           </div>
           <p class="fine">Loan approval is subject to eligibility, creditworthiness, and bank evaluation.</p>
         </div>
-        <div class="page-hero-media is-wide">
-          <img src="images/web/loan-government.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
+        <div class="page-hero-media">
+          <img src="images/web/brand/loan-government.jpg" alt="" width="1400" height="600" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -3895,20 +3755,13 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
     <section class="section" style="padding-top:0">
       <div class="container detail-layout">
         <div class="stack">
-          <section class="card" data-reveal>
-            <span class="eyebrow">Product overview</span>
-            <h2>Government Institutions Loan</h2>
-              <p>Flexible financing for government employees with stable income, subject to eligibility and bank evaluation.</p>
-          </section>
 
           <div class="grid-2">
             <section class="card" data-reveal>
-              <span class="eyebrow">Financing details</span>
               <h3>Loan features</h3>
               <ul class="checklist"><li>Low add-on rates</li><li>Loanable amount based on salary</li><li>Clear steps, with updates from your branch team</li><li>1–2 years amortized payment</li><li>Approval based on creditworthiness</li></ul>
             </section>
             <section class="card" id="loan-government-requirements" data-reveal>
-              <span class="eyebrow">Before you apply</span>
               <h3>Requirements</h3>
               <ul class="checklist"><li class="group">For the institution</li><li>Sangguniang Bayan Resolution (MOA)</li><li>2pcs of 1x1 picture of the authorized signatory</li><li>Latest 2 valid IDs</li><li class="group">For the employee</li><li>2pcs of 1x1 picture</li><li>Latest 2 valid IDs</li><li>Payslips for 3 consecutive months</li><li>Certificate of employment</li><li>Authority to Deduct (ATD)</li></ul>
               
@@ -4169,7 +4022,7 @@ a[href^="tel:"], a[href^="mailto:"] { padding-block: 4px; }
       <div class="lightbox-bottom">
         <button type="button" data-prev aria-label="Previous page">← Prev</button>
         <span class="lightbox-count" id="lightboxCount"></span>
-        <button type="button" data-next aria-label="Next page">Next →</button>
+        <button type="button" data-next aria-label="Next page">Next</button>
       </div>
     </div>
   
@@ -9977,7 +9830,7 @@ window.ANNUAL_REPORTS = {
           // Fade between pages where the browser supports it (not when jumping to a spot inside a page)
           var next = page;
           var swap = function () { pages.forEach(function (p) { p.hidden = p !== next; }); window.scrollTo(0, 0); };
-          if (current && !target && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
+          if (current && !target && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap).ready.catch(function () {});
           else pages.forEach(function (p) { p.hidden = p !== page; });
           current = page;
           document.title = page.dataset.title;
